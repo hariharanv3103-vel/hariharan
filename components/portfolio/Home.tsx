@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -47,13 +46,6 @@ const socialLinks = [
     ),
   },
 ];
-
-function scrollToSection(id: string) {
-  document.getElementById(id)?.scrollIntoView({
-    behavior: "smooth",
-    block: "start",
-  });
-}
 
 export default function Home() {
   return (
@@ -118,21 +110,19 @@ export default function Home() {
         </div>
 
         <div className="hero-actions">
-          <button
-            type="button"
+          <a
+            href="#about-me"
             className="hero-button hero-button-primary"
-            onClick={() => scrollToSection("about-me")}
           >
             Explore My Portfolio <span aria-hidden="true">⟶</span>
-          </button>
+          </a>
 
-          <button
-            type="button"
+          <a
+            href="#contact"
             className="hero-button hero-button-secondary"
-            onClick={() => scrollToSection("contact")}
           >
             Contact Me
-          </button>
+          </a>
 
           <div className="hero-socials">
             {socialLinks.map((social) => (
